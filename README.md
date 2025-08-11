@@ -38,12 +38,6 @@ A full-stack e-commerce application built with Angular frontend and ASP.NET Core
 - AutoMapper
 - Razorpay SDK
 
-## Prerequisites
-
-- Node.js (v18 or higher)
-- .NET 8.0 SDK
-- SQL Server (LocalDB or full version)
-- Visual Studio or VS Code
 
 ## Setup Instructions
 
@@ -182,6 +176,3 @@ The application uses Razorpay for payment processing:
 3. Make your changes
 4. Submit a pull request
 
-## License
-
-This project is licensed under the MIT License.
